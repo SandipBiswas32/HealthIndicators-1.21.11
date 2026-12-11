@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "healthindicators",
+  "version": "${version}",
+  "name": "PlayerHealthIndicators",
+  "description": "Displays a health bar above players",
+  "authors": ["Gaider10", "HuTARQ"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["me.andrew.healthindicators.HealthIndicatorsMod"]
+  },
+  "mixins": ["healthindicators.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

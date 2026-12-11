@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "me.andrew.healthindicators.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "LivingEntityRendererMixin",
+    "PlayerEntityRenderStateMixin",
+    "PlayerEntityRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
